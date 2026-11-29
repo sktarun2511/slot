@@ -15,3 +15,8 @@ class TimetablePageTests(TestCase):
         self.assertContains(response, 'PYTHON')
         self.assertContains(response, 'CAREER DEV')
         self.assertContains(response, 'colspan="6">LUNCH</td>')
+        self.assertContains(response, '<img src="your-saveetha-logo.png"')
+        self.assertLess(
+            response.content.index(b'<!-- Replace the path and uncomment'),
+            response.content.index(b'<h1>SEMESTER TIME TABLE</h1>'),
+        )

@@ -73,6 +73,15 @@ urlpatterns = [
 
         .logo-space {
             height: 112px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .college-logo {
+            max-width: 100%;
+            max-height: 100px;
+            object-fit: contain;
         }
 
         h1 {
@@ -168,7 +177,11 @@ urlpatterns = [
 </head>
 <body>
     <main>
-        <div class="logo-space" aria-hidden="true"></div>
+        <div class="logo-space">
+            <!-- Replace the path and uncomment to add your logo:
+            <img src="your-saveetha-logo.png" alt="Saveetha Engineering College logo" class="college-logo">
+            -->
+        </div>
         <h1>SEMESTER TIME TABLE</h1>
 
         <div class="table-scroll">
