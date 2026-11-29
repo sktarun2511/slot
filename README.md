@@ -40,6 +40,7 @@ urlpatterns = [
 ### Template: `Tarun/slotapp/templates/slotapp/timetable.html`
 ```html
 <!DOCTYPE html>
+{% load static %}
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -178,9 +179,7 @@ urlpatterns = [
 <body>
     <main>
         <div class="logo-space">
-            <!-- Replace the path and uncomment to add your logo:
-            <img src="your-saveetha-logo.png" alt="Saveetha Engineering College logo" class="college-logo">
-            -->
+            <img src="{% static 'slotapp/logo.png' %}" alt="Saveetha Engineering College logo" class="college-logo">
         </div>
         <h1>SEMESTER TIME TABLE</h1>
 
